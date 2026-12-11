@@ -1,0 +1,2133 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClearPath Shopper Guide | Independent Shopping Information &amp; Customer Guidance</title>
+  <meta name="description" content="Independent shopping information and customer guidance service. Explore order processes, delivery updates, returns, and general shopping support 24/7 at 1-844-940-1708.">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #12345A;
+      --dark-blue: #173B68;
+      --navy-light: #1f4e87;
+      --white: #FFFFFF;
+      --light-gray: #F4F6F8;
+      --border-gray: #DCE2E8;
+      --text-dark: #1A2433;
+      --text-muted: #526071;
+      --yellow: #F5C542;
+      --yellow-hover: #e5b32a;
+      --red: #C62828;
+      --red-hover: #a81e1e;
+      --green: #1E7E34;
+      --shadow-sm: 0 2px 8px rgba(18, 52, 90, 0.06);
+      --shadow-md: 0 8px 24px rgba(18, 52, 90, 0.10);
+      --shadow-lg: 0 16px 36px rgba(18, 52, 90, 0.16);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 84px; /* Space for fixed bottom call banner */
+    }
+
+    body.banner-dismissed {
+      padding-bottom: 0;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Announcement Bar */
+    .announcement-bar {
+      background-color: var(--navy);
+      color: var(--white);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 9px 16px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .announcement-bar span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--yellow);
+      border-radius: 50%;
+      display: inline-block;
+      box-shadow: 0 0 0 3px rgba(245, 197, 66, 0.3);
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 990;
+      background-color: var(--white);
+      box-shadow: var(--shadow-sm);
+      border-bottom: 1px solid var(--border-gray);
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 14px 0;
+    }
+
+    /* Original Logo */
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--dark-blue) 100%);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      box-shadow: 0 3px 10px rgba(18, 52, 90, 0.2);
+    }
+
+    .logo-mark::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background-color: var(--red);
+      border-radius: 0 0 10px 10px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-tagline {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--red);
+      margin-top: 2px;
+    }
+
+    /* Large Retail-Style Search Bar */
+    .header-search {
+      flex: 1;
+      max-width: 540px;
+      position: relative;
+    }
+
+    .search-form {
+      display: flex;
+      width: 100%;
+      border: 2px solid var(--navy);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--white);
+      transition: var(--transition);
+    }
+
+    .search-form:focus-within {
+      box-shadow: 0 0 0 3px rgba(18, 52, 90, 0.15);
+    }
+
+    .search-input {
+      flex: 1;
+      border: none;
+      padding: 10px 14px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: var(--text-dark);
+      outline: none;
+    }
+
+    .search-btn {
+      background-color: var(--navy);
+      color: var(--white);
+      border: none;
+      padding: 0 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      gap: 6px;
+      transition: var(--transition);
+    }
+
+    .search-btn:hover {
+      background-color: var(--dark-blue);
+    }
+
+    /* Live Search Results Dropdown */
+    .search-results-dropdown {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      z-index: 1000;
+      display: none;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .search-results-dropdown.active {
+      display: block;
+    }
+
+    .search-result-header {
+      padding: 10px 14px;
+      background: var(--light-gray);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-gray);
+    }
+
+    .search-result-item {
+      display: block;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--light-gray);
+      transition: background 0.15s ease;
+    }
+
+    .search-result-item:hover {
+      background-color: #f0f5fa;
+    }
+
+    .search-result-title {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.92rem;
+      margin-bottom: 2px;
+    }
+
+    .search-result-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .search-no-results {
+      padding: 16px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Header CTA & Mobile Menu Toggle */
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn-call-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--red);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 3px 10px rgba(198, 40, 40, 0.25);
+      transition: var(--transition);
+    }
+
+    .btn-call-header:hover {
+      background-color: var(--red-hover);
+      transform: translateY(-1px);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: var(--light-gray);
+      border: 1px solid var(--border-gray);
+      color: var(--navy);
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Navigation Bar */
+    .main-nav {
+      background-color: var(--dark-blue);
+      color: var(--white);
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0;
+    }
+
+    .nav-list a {
+      display: block;
+      padding: 11px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.92);
+      transition: var(--transition);
+      border-bottom: 3px solid transparent;
+    }
+
+    .nav-list a:hover,
+    .nav-list a.active {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--yellow);
+      border-bottom-color: var(--yellow);
+    }
+
+    /* Independent Transparency Strip */
+    .disclosure-banner {
+      background-color: #FFFBEB;
+      border-bottom: 1px solid #F3E2A9;
+      padding: 10px 0;
+      font-size: 0.83rem;
+      color: #4A3B10;
+    }
+
+    .disclosure-inner {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .disclosure-badge {
+      background-color: var(--navy);
+      color: var(--white);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 4px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(105deg, rgba(18, 52, 90, 0.94) 0%, rgba(23, 59, 104, 0.86) 55%, rgba(18, 52, 90, 0.75) 100%),
+                  url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: var(--white);
+      padding: 76px 0 84px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .availability-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(245, 197, 66, 0.16);
+      border: 1px solid var(--yellow);
+      color: var(--yellow);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      font-size: 1.12rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 30px;
+      max-width: 620px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-primary-yellow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--yellow);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 1.02rem;
+      padding: 15px 26px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+      transition: var(--transition);
+    }
+
+    .btn-primary-yellow:hover {
+      background-color: var(--yellow-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 2px solid var(--white);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 13px 24px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .btn-secondary-outline:hover {
+      background-color: var(--white);
+      color: var(--navy);
+    }
+
+    .hero-card {
+      background: var(--white);
+      color: var(--text-dark);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      border-top: 5px solid var(--yellow);
+    }
+
+    .hero-card h2 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+
+    .hero-card-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+
+    .hero-card-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .check-icon {
+      color: var(--green);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .hero-card-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: var(--light-gray);
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border-left: 3px solid var(--navy);
+    }
+
+    /* Section Commons */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-alt {
+      background-color: var(--light-gray);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--red);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+      letter-spacing: -0.015em;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* Shopping Categories Grid */
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .category-card {
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--navy);
+    }
+
+    .category-img-wrap {
+      height: 175px;
+      overflow: hidden;
+      background-color: #e9eef4;
+      position: relative;
+    }
+
+    .category-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .category-card:hover .category-img-wrap img {
+      transform: scale(1.06);
+    }
+
+    .category-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(18, 52, 90, 0.88);
+      color: var(--white);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 4px;
+    }
+
+    .category-body {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .category-body h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .category-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .category-link {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--dark-blue);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .category-link:hover {
+      color: var(--red);
+    }
+
+    /* Shopping Information Cards */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .info-card {
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .info-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-top: 4px solid var(--navy);
+    }
+
+    .info-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background-color: #EBF1F8;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .info-card h3 {
+      font-size: 1.16rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .info-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .info-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--light-gray);
+    }
+
+    .learn-more-link {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: var(--transition);
+    }
+
+    .learn-more-link:hover {
+      color: var(--red);
+    }
+
+    .mini-call-link {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--red);
+      background: #FDF2F2;
+      padding: 6px 10px;
+      border-radius: 5px;
+      transition: var(--transition);
+    }
+
+    .mini-call-link:hover {
+      background: var(--red);
+      color: var(--white);
+    }
+
+    .section-call-strip {
+      margin-top: 42px;
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-left: 5px solid var(--yellow);
+      border-radius: var(--radius-md);
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-call-strip strong {
+      color: var(--navy);
+      font-size: 1.05rem;
+      display: block;
+    }
+
+    .section-call-strip span {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* How Our Service Works */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .step-card {
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius-md);
+      padding: 32px 26px;
+      text-align: center;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-number {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: var(--navy);
+      color: var(--yellow);
+      font-size: 1.25rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px;
+      box-shadow: 0 4px 12px rgba(18, 52, 90, 0.2);
+    }
+
+    .step-card h3 {
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .step-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    /* Why Contact Us / About Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .why-item {
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .why-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background-color: var(--navy);
+      color: var(--yellow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-item h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .why-item p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* FAQ Accordion */
+    .faq-container {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      transition: background 0.2s ease;
+    }
+
+    .faq-question:hover {
+      background-color: #f8fafc;
+    }
+
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: var(--light-gray);
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      flex-shrink: 0;
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background-color: var(--navy);
+      color: var(--white);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 24px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 320px;
+      padding-bottom: 22px;
+    }
+
+    /* Homepage Call-to-Action Banner */
+    .mid-cta {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--dark-blue) 100%);
+      color: var(--white);
+      padding: 64px 0;
+      text-align: center;
+    }
+
+    .mid-cta h2 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .mid-cta p {
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 28px;
+    }
+
+    /* Policy & Legal Section */
+    .policies-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .policy-box {
+      background: var(--white);
+      border: 1px solid var(--border-gray);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .policy-box h3 {
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .policy-box p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #0D2642;
+      color: rgba(255, 255, 255, 0.85);
+      padding: 60px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 36px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand-name {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .footer-desc {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 18px;
+    }
+
+    .footer-col h4 {
+      color: var(--yellow);
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--yellow);
+      text-decoration: underline;
+    }
+
+    .footer-phone-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .footer-phone-box p {
+      font-size: 0.84rem;
+      margin-bottom: 10px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .btn-footer-call {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background-color: var(--yellow);
+      color: var(--navy);
+      font-weight: 800;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .btn-footer-call:hover {
+      background-color: var(--yellow-hover);
+    }
+
+    .footer-disclaimer {
+      margin-top: 28px;
+      padding: 18px;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.55;
+    }
+
+    .footer-bottom {
+      margin-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* Fixed Bottom Call Banner */
+    .fixed-call-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 995;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--dark-blue) 100%);
+      color: var(--white);
+      border-top: 2px solid var(--yellow);
+      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.22);
+      padding: 12px 16px;
+      transition: transform 0.3s ease;
+    }
+
+    .fixed-call-banner.hidden {
+      display: none;
+    }
+
+    .fixed-banner-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .fixed-banner-text {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .fixed-status-tag {
+      background-color: rgba(245, 197, 66, 0.2);
+      border: 1px solid var(--yellow);
+      color: var(--yellow);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .fixed-banner-msg {
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+
+    .fixed-banner-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn-fixed-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--yellow);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 0.96rem;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-fixed-call:hover {
+      background-color: var(--yellow-hover);
+      transform: scale(1.02);
+    }
+
+    .btn-close-banner {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: var(--white);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      line-height: 1;
+      transition: var(--transition);
+    }
+
+    .btn-close-banner:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Scroll to Top Button */
+    .scroll-top-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 86px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--navy);
+      color: var(--white);
+      border: 2px solid var(--white);
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 980;
+      transition: var(--transition);
+    }
+
+    body.banner-dismissed .scroll-top-btn {
+      bottom: 24px;
+    }
+
+    .scroll-top-btn.visible {
+      display: flex;
+    }
+
+    .scroll-top-btn:hover {
+      background-color: var(--red);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .info-grid,
+      .steps-grid,
+      .why-grid,
+      .policies-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-top {
+        flex-wrap: wrap;
+      }
+
+      .header-search {
+        order: 3;
+        max-width: 100%;
+        width: 100%;
+      }
+
+      .mobile-menu-btn {
+        display: flex;
+      }
+
+      .main-nav {
+        display: none;
+      }
+
+      .main-nav.open {
+        display: block;
+      }
+
+      .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 8px 0;
+      }
+
+      .nav-list a {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 12px 20px;
+      }
+
+      .btn-call-header span.call-label-full {
+        display: none;
+      }
+
+      .categories-grid,
+      .info-grid,
+      .steps-grid,
+      .why-grid,
+      .policies-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .fixed-banner-inner {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .fixed-status-tag {
+        display: none;
+      }
+
+      .fixed-banner-msg {
+        font-size: 0.84rem;
+        line-height: 1.3;
+      }
+
+      .btn-fixed-call {
+        padding: 9px 14px;
+        font-size: 0.88rem;
+      }
+
+      body {
+        padding-bottom: 92px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <span>
+      <i class="pulse-dot" aria-hidden="true"></i>
+      Independent Shopping Information &amp; Customer Guidance – Phone Assistance Available 24/7
+    </span>
+  </div>
+
+  <!-- Sticky Retail-Style Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <!-- Original Business Logo -->
+        <a href="index.html" class="brand-logo" aria-label="ClearPath Shopper Guide Home">
+          <div aria-hidden="true">
+           <img src="Costco_Wholesale_logo_2010-10-26.svg" style="width: 150px;">
+          
+          </div>
+          
+        </a>
+
+        <!-- Large Product-Style Search Bar -->
+        <div class="header-search">
+          <form class="search-form" id="siteSearchForm" role="search" autocomplete="off">
+            <input type="search" id="siteSearchInput" class="search-input" placeholder="Search shopping guides, returns, shipping, categories..." aria-label="Search shopping information">
+            <button type="submit" class="search-btn" aria-label="Submit search">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span>Search</span>
+            </button>
+          </form>
+          <div class="search-results-dropdown" id="searchResultsDropdown" role="region" aria-live="polite"></div>
+        </div>
+
+        <!-- Prominent Call Now Button & Mobile Hamburger -->
+        <div class="header-actions">
+          <a href="tel:+18449401708" class="btn-call-header" aria-label="Call Now 1-844-940-1708">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>Call Now: 1-844-940-1708</span>
+          </a>
+
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Links -->
+    <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+      <div class="container">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="#shopping-information">Shopping Information</a></li>
+          <li><a href="#popular-categories">Popular Categories</a></li>
+          <li><a href="#about-us">About Us</a></li>
+          <li><a href="customer-service.html">Customer Service</a></li>
+          <li><a href="customer-service.html#contact-section">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Prominent Independent Service Disclosure -->
+  <div class="disclosure-banner">
+    <div class="container disclosure-inner">
+      <span class="disclosure-badge">Independent Service</span>
+      <p>
+        This website is operated by an independent third-party shopping information and customer guidance service. We are not affiliated with, endorsed by, or authorized by Costco or any other retailer. We do not operate retailer accounts, process orders, issue refunds, or make decisions on behalf of retailers.
+      </p>
+    </div>
+  </div>
+
+  <!-- Homepage Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="availability-pill">
+          <i class="pulse-dot" aria-hidden="true"></i>
+          Phone Guidance Available 24/7
+        </div>
+        <h1>Helpful Shopping Information and Customer Guidance</h1>
+        <p>
+          Explore shopping information, learn about common order and delivery processes, and get general guidance for everyday online shopping questions.
+        </p>
+        <div class="hero-cta-group">
+          <a href="tel:+18449401708" class="btn-primary-yellow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Call 1-844-940-1708
+          </a>
+          <a href="#shopping-information" class="btn-secondary-outline">
+            Explore Information
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Guidance Overview">
+        <h2>What Our Independent Guidance Covers</h2>
+        <ul class="hero-card-list">
+          <li><span class="check-icon">✓</span> Step-by-step explanations of typical online checkout &amp; order tracking</li>
+          <li><span class="check-icon">✓</span> General walkthroughs of standard return &amp; refund timelines</li>
+          <li><span class="check-icon">✓</span> Help locating official retailer support pages and tools</li>
+          <li><span class="check-icon">✓</span> Free general phone guidance with zero purchase obligation</li>
+        </ul>
+        <div class="hero-card-note">
+          <strong>Privacy Reminder:</strong> Never share account passwords, PINs, verification codes, or full payment card numbers during any call.
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Popular Shopping Categories -->
+  <section class="section" id="popular-categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Browse Department Guides</span>
+        <h2>Popular Shopping Categories</h2>
+        <p>
+          Review general buying tips, delivery considerations, and common return guidelines across major warehouse and retail shopping categories.
+        </p>
+      </div>
+
+      <div class="categories-grid">
+        <!-- 1. Home & Furniture -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Freight &amp; Delivery Guide</span>
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Modern living room sofa and home furniture" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Home &amp; Furniture</h3>
+              <p>Learn how scheduled freight deliveries, threshold drop-offs, and large-item return windows generally work.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Delivery Guidance →</a>
+          </div>
+        </article>
+
+        <!-- 2. Electronics -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Warranty &amp; Return Info</span>
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Laptop, headphones, and consumer electronics on a desk" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Electronics</h3>
+              <p>Understand common return window rules for computers, TVs, and gadgets, plus how serial numbers are checked.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Return Guidance →</a>
+          </div>
+        </article>
+
+        <!-- 3. Kitchen & Dining -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Appliance &amp; Cookware</span>
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Modern kitchen countertop with cookware and dining essentials" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Kitchen &amp; Dining</h3>
+              <p>General information on small appliance packaging, multi-piece cookware sets, and standard replacement requests.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Order Guidance →</a>
+          </div>
+        </article>
+
+        <!-- 4. Clothing & Accessories -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Sizing &amp; Exchanges</span>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Neatly folded apparel and clothing racks in a retail setting" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Clothing &amp; Accessories</h3>
+              <p>Tips on checking size charts, tag requirements for apparel returns, and tracking split-shipment clothing orders.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Sizing &amp; Return Info →</a>
+          </div>
+        </article>
+
+        <!-- 5. Health & Personal Care -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Item Eligibility Guide</span>
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Personal care bottles and wellness essentials" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Health &amp; Personal Care</h3>
+              <p>Learn which sealed personal care items are typically eligible for return and how recurring household orders work.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Category Info →</a>
+          </div>
+        </article>
+
+        <!-- 6. Grocery & Household -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Bulk &amp; Pantry Orders</span>
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Fresh produce and pantry grocery aisles" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Grocery &amp; Household</h3>
+              <p>Understand differences between standard parcel shipping and local same-day grocery delivery windows.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Delivery Info →</a>
+          </div>
+        </article>
+
+        <!-- 7. Outdoor & Garden -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Seasonal &amp; Patio</span>
+            <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Outdoor patio furniture and garden landscaping" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Outdoor &amp; Garden</h3>
+              <p>General guidance on seasonal patio shipments, multi-box deliveries, and assembly hardware checks.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Shipping Info →</a>
+          </div>
+        </article>
+
+        <!-- 8. Office Essentials -->
+        <article class="category-card" data-search-item="">
+          <div class="category-img-wrap">
+            <span class="category-tag">Workspace Supplies</span>
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Clean modern office desk and workspace supplies" loading="lazy">
+          </div>
+          <div class="category-body">
+            <div>
+              <h3>Office Essentials</h3>
+              <p>Information on bulk paper supplies, desk chair freight tracking, and locating digital order receipts.</p>
+            </div>
+            <a href="customer-service.html#support-topics" class="category-link">View Receipt Guidance →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shopping Information Section -->
+  <section class="section section-alt" id="shopping-information">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Step-by-Step Consumer Resources</span>
+        <h2>Shopping Information &amp; Process Guides</h2>
+        <p>
+          Clear, plain-language explanations of everyday online shopping workflows so you know what to expect from checkout to delivery.
+        </p>
+      </div>
+
+      <div class="info-grid">
+        <!-- Card 1 -->
+        <article class="info-card" data-search-item="">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <h3>Understanding Online Orders</h3>
+          <p>
+            Learn how order confirmation emails work, why multi-item purchases sometimes split into separate order numbers, and where retailers list status updates.
+          </p>
+          <div class="info-card-actions">
+            <a href="customer-service.html#support-topics" class="learn-more-link">Learn More →</a>
+            <a href="tel:+18449401708" class="mini-call-link">Call 1-844-940-1708</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="info-card" data-search-item="">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <h3>Shipping and Delivery Information</h3>
+          <p>
+            Understand carrier tracking milestones such as "Label Created," "In Transit," and "Out for Delivery," plus what to do if a package shows delayed scans.
+          </p>
+          <div class="info-card-actions">
+            <a href="customer-service.html#support-topics" class="learn-more-link">Learn More →</a>
+            <a href="tel:+18449401708" class="mini-call-link">Call 1-844-940-1708</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="info-card" data-search-item="">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="1 4 1 10 7 10"></polyline>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+            </svg>
+          </div>
+          <h3>Return and Refund Processes</h3>
+          <p>
+            Review typical mail-in versus in-warehouse return steps, how return shipping labels are generated, and standard bank processing times for refunds.
+          </p>
+          <div class="info-card-actions">
+            <a href="customer-service.html#support-topics" class="learn-more-link">Learn More →</a>
+            <a href="tel:+18449401708" class="mini-call-link">Call 1-844-940-1708</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="info-card" data-search-item="">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+              <line x1="1" y1="10" x2="23" y2="10"></line>
+            </svg>
+          </div>
+          <h3>Payment Method Information</h3>
+          <p>
+            General explanations of temporary authorization holds, split-shipment billing, gift card balances, and common card-decline messages at checkout.
+          </p>
+          <div class="info-card-actions">
+            <a href="customer-service.html#support-topics" class="learn-more-link">Learn More →</a>
+            <a href="tel:+18449401708" class="mini-call-link">Call 1-844-940-1708</a>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="info-card" data-search-item="">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <h3>Shopping Account Navigation</h3>
+          <p>
+            Find out where retailers typically place order history, saved shipping addresses, communication preferences, and official self-service portals.
+          </p>
+          <div class="info-card-actions">
+            <a href="customer-service.html#support-topics" class="learn-more-link">Learn More →</a>
+            <a href="tel:+18449401708" class="mini-call-link">Call 1-844-940-1708</a>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="info-card" data-search-item="">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </div>
+          <h3>General Customer-Service Guidance</h3>
+          <p>
+            Learn what details to have ready—such as order dates and public tracking numbers—before contacting a retailer's official customer care channel.
+          </p>
+          <div class="info-card-actions">
+            <a href="customer-service.html#support-topics" class="learn-more-link">Learn More →</a>
+            <a href="tel:+18449401708" class="mini-call-link">Call 1-844-940-1708</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Shopping Information Call Strip -->
+      <div class="section-call-strip">
+        <div>
+          <strong>Prefer to ask a general shopping process question by phone?</strong>
+          <span>Our independent information line provides free general guidance 24/7.</span>
+        </div>
+        <a href="tel:+18449401708" class="btn-call-header">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Call 1-844-940-1708</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How Our Service Works -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Simple Three-Step Process</span>
+        <h2>How Our Service Works</h2>
+        <p>
+          Getting clear, general information about everyday online shopping topics takes just three straightforward steps.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Call Our Independent Guidance Line</h3>
+          <p>
+            Dial <a href="tel:+18449401708" style="color: var(--navy); font-weight: 700;">1-844-940-1708</a> any time, day or night, to connect with our independent information desk.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Explain Your General Shopping Question</h3>
+          <p>
+            Share your general question about shipping updates, return steps, payment messages, or navigating a retailer's public website.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Receive Helpful Process Information</h3>
+          <p>
+            Get plain-language guidance on how common shopping workflows operate and where to locate official retailer support tools.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Contact Us / About Us -->
+  <section class="section section-alt" id="about-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">About ClearPath Shopper Guide</span>
+        <h2>Why Contact Us?</h2>
+        <p>
+          We provide straightforward, transparent shopping education designed to help everyday consumers understand online retail workflows.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-badge" aria-hidden="true">✓</div>
+          <div>
+            <h3>Independent Third-Party Service</h3>
+            <p>We operate independently and are not affiliated with Costco or any retailer, giving you unbiased general information.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-badge" aria-hidden="true">✓</div>
+          <div>
+            <h3>Helpful General Shopping Guidance</h3>
+            <p>Practical explanations covering order tracking, return procedures, refund timelines, and account navigation.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-badge" aria-hidden="true">✓</div>
+          <div>
+            <h3>24/7 Availability</h3>
+            <p>Our general information phone line is maintained 24 hours a day, 7 days a week for your convenience.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-badge" aria-hidden="true">✓</div>
+          <div>
+            <h3>Free Phone Guidance</h3>
+            <p>Our general phone guidance service is completely free of charge—we never ask for payment or credit card details.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-badge" aria-hidden="true">✓</div>
+          <div>
+            <h3>Clear Explanations</h3>
+            <p>We break down confusing retail terms, carrier status codes, and billing authorizations in plain English.</p>
+          </div>
+        </div>
+
+        <div class="why-item">
+          <div class="why-badge" aria-hidden="true">✓</div>
+          <div>
+            <h3>No Obligation to Purchase</h3>
+            <p>There are no subscriptions, memberships, or products sold through our guidance line.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frequently Asked Questions -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Transparent Answers</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>
+          Important details about what our independent guidance service does, what we do not do, and how to protect your personal information.
+        </p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item open" data-search-item="">
+          <button class="faq-question" aria-expanded="true">
+            <span>What kind of shopping guidance do you provide?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            We provide general educational and informational guidance on common online shopping topics, including how to read carrier tracking statuses, how standard return and refund processes generally work, what common payment authorization messages mean, and where to find official self-service pages on major retail websites.
+          </div>
+        </div>
+
+        <div class="faq-item" data-search-item="">
+          <button class="faq-question" aria-expanded="false">
+            <span>Is phone assistance free?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Yes. Our general shopping information and phone guidance service is completely free. We do not charge consultation fees, sell memberships, or collect payment information over the phone. Standard carrier call rates may apply depending on your phone plan.
+          </div>
+        </div>
+
+        <div class="faq-item" data-search-item="">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are you available 24/7?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Yes, our independent phone guidance line at 1-844-940-1708 is available 24 hours a day, 7 days a week to answer general questions about common online shopping workflows.
+          </div>
+        </div>
+
+        <div class="faq-item" data-search-item="">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are you affiliated with Costco?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            No. ClearPath Shopper Guide is an independent third-party information service. We are not affiliated with, endorsed by, sponsored by, or authorized by Costco Wholesale Corporation or any other retailer. If you need official Costco member services, please visit Costco's official website directly.
+          </div>
+        </div>
+
+        <div class="faq-item" data-search-item="">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can you access my shopping account?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            No. Because we are an independent information service, we have zero access to any retailer's internal systems, customer databases, or personal shopping accounts. Only the retailer where you placed your order can view your private account details.
+          </div>
+        </div>
+
+        <div class="faq-item" data-search-item="">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can you issue refunds or change orders?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            No. We cannot place, modify, or cancel orders, approve returns, issue refunds, or guarantee delivery dates. We can only explain how those processes generally work and guide you toward the official channels of the retailer you shopped with.
+          </div>
+        </div>
+
+        <div class="faq-item" data-search-item="">
+          <button class="faq-question" aria-expanded="false">
+            <span>What information should I never share over the phone?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            You should never share account passwords, PINs, one-time SMS or email verification codes, Social Security numbers, or full credit/debit card numbers over the phone with our team or any unverified caller. Our team will never ask for sensitive login or financial credentials.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Homepage Call-to-Action -->
+  <section class="mid-cta">
+    <div class="container">
+      <h2>Have a Shopping-Related Question?</h2>
+      <p>Speak with our independent information and guidance team.</p>
+      <a href="tel:+18449401708" class="btn-primary-yellow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        Call 1-844-940-1708
+      </a>
+    </div>
+  </section>
+
+  <!-- Accessible Policy & Transparency Section -->
+  <section class="section section-alt" id="policies">
+    <div class="container">
+      <div class="policies-grid">
+        <div class="policy-box" id="privacy-policy">
+          <h3>Privacy Policy Summary</h3>
+          <p>
+            ClearPath Shopper Guide respects visitor privacy. We do not request account passwords, payment card details, PINs, or verification codes. Basic web analytics and voluntary contact inquiries are used solely to respond to general information requests and are never sold to third parties.
+          </p>
+        </div>
+
+        <div class="policy-box" id="terms-conditions">
+          <h3>Terms &amp; Conditions</h3>
+          <p>
+            All articles, guides, and phone assistance provided on this website are for general informational purposes only. We make no guarantees regarding retailer policies, refund approvals, or shipping timelines, which are governed exclusively by each respective retailer.
+          </p>
+        </div>
+
+        <div class="policy-box" id="service-disclaimer">
+          <h3>Independent Service Disclaimer</h3>
+          <p>
+            ClearPath Shopper Guide is an independent third-party resource. Any mention of retail categories or general warehouse shopping practices does not imply partnership, sponsorship, or authorization by Costco or any other brand.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">ClearPath Shopper Guide</div>
+          <p class="footer-desc">
+            An independent shopping information and customer guidance resource helping consumers understand online ordering, shipping, and return workflows.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about-us">About Us</a></li>
+            <li><a href="#shopping-information">Shopping Information</a></li>
+            <li><a href="customer-service.html">Customer Service</a></li>
+            <li><a href="customer-service.html#contact-section">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Policies &amp; Disclosures</h4>
+          <ul class="footer-links">
+            <li><a href="#privacy-policy">Privacy Policy</a></li>
+            <li><a href="#terms-conditions">Terms and Conditions</a></li>
+            <li><a href="#service-disclaimer">Independent Service Disclaimer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>24/7 Guidance Line</h4>
+          <div class="footer-phone-box">
+            <p>Free general shopping information available 24 hours a day, 7 days a week.</p>
+            <a href="tel:+18449401708" class="btn-footer-call">
+              Call 1-844-940-1708
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <strong>Independent Service Disclosure:</strong> This website is operated by an independent third-party shopping information and customer guidance service. We are not affiliated with, endorsed by, or authorized by Costco or any other retailer. We do not operate retailer accounts, process orders, issue refunds, or make decisions on behalf of retailers.
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ClearPath Shopper Guide. All Rights Reserved.</span>
+        <span>General Guidance Line: <a href="tel:+18449401708" style="color: var(--yellow); font-weight: 700;">1-844-940-1708</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Fixed Bottom Call Banner -->
+  <div class="fixed-call-banner" id="fixedCallBanner" role="region" aria-label="24/7 Phone Guidance Banner">
+    <div class="fixed-banner-inner">
+      <div class="fixed-banner-text">
+        <span class="fixed-status-tag">24/7 AVAILABLE</span>
+        <span class="fixed-banner-msg">Need Shopping Guidance? Our Independent Support Team Is Available 24/7.</span>
+      </div>
+      <div class="fixed-banner-actions">
+        <a href="tel:+18449401708" class="btn-fixed-call">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Call 1-844-940-1708</span>
+        </a>
+        <button class="btn-close-banner" id="closeBannerBtn" aria-label="Dismiss bottom call banner">×</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile Hamburger Menu
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mainNav = document.getElementById('mainNav');
+
+      if (mobileMenuBtn && mainNav) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isOpen = mainNav.classList.toggle('open');
+          mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+      }
+
+      // Interactive FAQ Accordion
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach((item) => {
+        const btn = item.querySelector('.faq-question');
+        btn.addEventListener('click', () => {
+          const isOpen = item.classList.contains('open');
+          faqItems.forEach((other) => {
+            other.classList.remove('open');
+            other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // Fixed Bottom Call Banner Close Button
+      const fixedBanner = document.getElementById('fixedCallBanner');
+      const closeBannerBtn = document.getElementById('closeBannerBtn');
+
+      if (fixedBanner && closeBannerBtn) {
+        closeBannerBtn.addEventListener('click', () => {
+          fixedBanner.classList.add('hidden');
+          document.body.classList.add('banner-dismissed');
+        });
+      }
+
+      // Scroll-to-Top Button
+      const scrollTopBtn = document.getElementById('scrollTopBtn');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 400) {
+          scrollTopBtn.classList.add('visible');
+        } else {
+          scrollTopBtn.classList.remove('visible');
+        }
+      });
+
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Front-End Informational Content Search
+      const searchIndex = [
+        { title: 'Understanding Online Orders', desc: 'Order confirmations, split shipments, and status checks.', url: '#shopping-information' },
+        { title: 'Shipping and Delivery Information', desc: 'Carrier tracking milestones, freight delivery, and delays.', url: '#shopping-information' },
+        { title: 'Return and Refund Processes', desc: 'Mail-in returns, return labels, and bank refund processing times.', url: '#shopping-information' },
+        { title: 'Payment Method Information', desc: 'Authorization holds, split billing, and checkout messages.', url: '#shopping-information' },
+        { title: 'Shopping Account Navigation', desc: 'Finding order history, saved addresses, and official portals.', url: '#shopping-information' },
+        { title: 'Home & Furniture Category Guide', desc: 'Scheduled freight deliveries and large-item return windows.', url: '#popular-categories' },
+        { title: 'Electronics Category Guide', desc: 'Return windows for TVs, laptops, and serial number checks.', url: '#popular-categories' },
+        { title: 'Kitchen & Dining Category Guide', desc: 'Small appliances, cookware sets, and replacement requests.', url: '#popular-categories' },
+        { title: 'Clothing & Accessories Guide', desc: 'Size charts, apparel tag requirements, and split shipments.', url: '#popular-categories' },
+        { title: 'Health & Personal Care Guide', desc: 'Sealed item eligibility and recurring household orders.', url: '#popular-categories' },
+        { title: 'Grocery & Household Guide', desc: 'Parcel shipping vs. local grocery delivery windows.', url: '#popular-categories' },
+        { title: 'Outdoor & Garden Guide', desc: 'Seasonal patio shipments and multi-box deliveries.', url: '#popular-categories' },
+        { title: 'Office Essentials Guide', desc: 'Bulk workspace supplies and digital order receipts.', url: '#popular-categories' },
+        { title: 'Customer Service & Support Topics', desc: 'Dedicated guidance topics, FAQs, and contact options.', url: 'customer-service.html' },
+        { title: 'Independent Service & Costco Affiliation FAQ', desc: 'Clarification on third-party independence and account privacy.', url: '#faq' }
+      ];
+
+      const searchForm = document.getElementById('siteSearchForm');
+      const searchInput = document.getElementById('siteSearchInput');
+      const searchDropdown = document.getElementById('searchResultsDropdown');
+
+      function renderSearchResults(query) {
+        const trimmed = query.trim().toLowerCase();
+        if (!trimmed) {
+          searchDropdown.classList.remove('active');
+          return;
+        }
+
+        const matches = searchIndex.filter(
+          (entry) =>
+            entry.title.toLowerCase().includes(trimmed) ||
+            entry.desc.toLowerCase().includes(trimmed)
+        );
+
+        if (matches.length === 0) {
+          searchDropdown.innerHTML = `
+            <div class="search-result-header">Search Results</div>
+            <div class="search-no-results">
+              No matching guide found for "<strong>${trimmed.replace(/</g, '<')}</strong>".<br/>
+              Call <a href="tel:+18449401708" style="color:var(--red);font-weight:700;">1-844-940-1708</a> for general guidance.
+            </div>
+          `;
+        } else {
+          const itemsHtml = matches
+            .slice(0, 6)
+            .map(
+              (m) => `
+              <a href="${m.url}" class="search-result-item">
+                <div class="search-result-title">${m.title}</div>
+                <div class="search-result-desc">${m.desc}</div>
+              </a>
+            `
+            )
+            .join('');
+          searchDropdown.innerHTML = `
+            <div class="search-result-header">Informational Guides (${matches.length})</div>
+            ${itemsHtml}
+          `;
+        }
+        searchDropdown.classList.add('active');
+      }
+
+      searchInput.addEventListener('input', (e) => renderSearchResults(e.target.value));
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        renderSearchResults(searchInput.value);
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!searchForm.contains(e.target) && !searchDropdown.contains(e.target)) {
+          searchDropdown.classList.remove('active');
+        }
+      });
+
+      searchDropdown.addEventListener('click', () => {
+        searchDropdown.classList.remove('active');
+      });
+    })();
+  </script>
+
+
+</body></html>
